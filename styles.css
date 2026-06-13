@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(243, 203, 150);
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 300px);
+    justify-content: center;
+    gap: 10px;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.product p, .product span {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+
+.product img {
+    border-radius: 10px;
+}
